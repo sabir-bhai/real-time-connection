@@ -8,6 +8,18 @@
     },
     {
       "path": "./apps/api-gateway"
+    },
+    {
+      "path": "./apps/product-service"
+    },
+    {
+      "path": "./apps/user-ui"
+    },
+    {
+      "path": "./apps/admin-ui"
+    },
+    {
+      "path": "./apps/user-service"
     }
   ]
 }
